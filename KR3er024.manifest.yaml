@@ -1,0 +1,1501 @@
+canonical_identifier: bkk:krp/KR3er024/v1
+canonical_location: https://kanripo.org/bkk/KR3er024/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 平治會萃
+  identifiers:
+    krp: KR3er024
+  tags:
+    kr-categories: KR3er
+    tls-dates: dat04310
+  source:
+    repository: tls-texts
+    path: data/tls/KR3er024.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3er024_001.yaml, hash: 'sha256:be878a2444b6a8d63e254b09e47de356bf2124e4b73fedeb1d51b4e443430b05'}
+  - {seq: 2, filename: KR3er024_002.yaml, hash: 'sha256:c11e5cc842230717a0c5b7785c341bf72fccfe077fd9f6c4a07c2fa074a9b5fc'}
+  - {seq: 3, filename: KR3er024_003.yaml, hash: 'sha256:cc827816bd0d8b1d1714077781292779d42614e18f4eecd03dd85f7ea95c5b8b'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3er024_001.markers.yaml, hash: 'sha256:70d2e940b0fd4bb1e45022629f276dffe44ea7199dacbb880c71d2311635a9ca'}
+  - {seq: 2, role: markers, filename: assets/KR3er024_002.markers.yaml, hash: 'sha256:c73a24c01d0ccb93392e330a5fda0457124241277cd6982b079f66ba7d0e8d27'}
+  - {seq: 3, role: markers, filename: assets/KR3er024_003.markers.yaml, hash: 'sha256:11c3f41a733ceac224d66de8e89ad08b0aa25b33a2fd50883e8cab9582710d6c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2.h1s1
+    span:
+    - body
+    - 0
+    - 8885
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d2
+    span:
+    - body
+    - 2
+    - 399
+  label: 中風
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d3
+    span:
+    - body
+    - 399
+    - 686
+  label: 六郁
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d4
+    span:
+    - body
+    - 686
+    - 1337
+  label: 癘
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d5
+    span:
+    - body
+    - 1337
+    - 1457
+  label: 寒主乎溫散
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d6
+    span:
+    - body
+    - 1457
+    - 1558
+  label: 傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d7
+    span:
+    - body
+    - 1558
+    - 1784
+  label: 暑
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d8
+    span:
+    - body
+    - 1784
+    - 1844
+  label: 注夏屬陰虛元氣不足
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d9
+    span:
+    - body
+    - 1844
+    - 1972
+  label: 暑風
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d10
+    span:
+    - body
+    - 1972
+    - 2153
+  label: 濕
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d11
+    span:
+    - body
+    - 2153
+    - 2240
+  label: 內傷
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d12
+    span:
+    - body
+    - 2240
+    - 2444
+  label: 火
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d13
+    span:
+    - body
+    - 2444
+    - 2471
+  label: 傷風
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d14
+    span:
+    - body
+    - 2471
+    - 2563
+  label: 發癍屬風熱
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d15
+    span:
+    - body
+    - 2563
+    - 2618
+  label: 疹
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d16
+    span:
+    - body
+    - 2618
+    - 2802
+  label: 溫病
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d17
+    span:
+    - body
+    - 2802
+    - 3208
+  label: 瘧
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d18
+    span:
+    - body
+    - 3208
+    - 3936
+  label: 咳嗽
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d19
+    span:
+    - body
+    - 3936
+    - 5156
+  label: 痰脈浮當吐
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d20
+    span:
+    - body
+    - 5156
+    - 5520
+  label: 喘
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d21
+    span:
+    - body
+    - 5520
+    - 5581
+  label: 哮專主於痰宜吐法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d22
+    span:
+    - body
+    - 5581
+    - 6110
+  label: 痢身熱後重腹痛下血
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d23
+    span:
+    - body
+    - 6110
+    - 6310
+  label: 噤口痢胃口熱甚故也
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d24
+    span:
+    - body
+    - 6310
+    - 6606
+  label: 泄瀉濕氣虛火痰食積
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d25
+    span:
+    - body
+    - 6606
+    - 6752
+  label: 脾泄
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d26
+    span:
+    - body
+    - 6752
+    - 6890
+  label: 霍亂
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d27
+    span:
+    - body
+    - 6890
+    - 6976
+  label: 乾霍亂
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d28
+    span:
+    - body
+    - 6976
+    - 7112
+  label: 嘔吐
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d29
+    span:
+    - body
+    - 7112
+    - 7172
+  label: 噁心有熱有痰有虛
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d30
+    span:
+    - body
+    - 7172
+    - 7446
+  label: 翻胃即膈噎噎乃翻胃之漸發揮備言
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d31
+    span:
+    - body
+    - 7446
+    - 7473
+  label: 傷食
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d32
+    span:
+    - body
+    - 7473
+    - 7517
+  label: 痞食積兼濕東垣有法有方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d33
+    span:
+    - body
+    - 7517
+    - 7539
+  label: 噯氣胃中有火有痰
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d34
+    span:
+    - body
+    - 7539
+    - 7596
+  label: 吞酸
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d35
+    span:
+    - body
+    - 7596
+    - 7658
+  label: 嘈雜只是痰因火動
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d36
+    span:
+    - body
+    - 7658
+    - 7750
+  label: 五疸
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d37
+    span:
+    - body
+    - 7750
+    - 7848
+  label: 消渴泄瀉
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d38
+    span:
+    - body
+    - 7848
+    - 8079
+  label: 水腫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d39
+    span:
+    - body
+    - 8079
+    - 8177
+  label: 鼓脹又名單鼓其詳在格致論中
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d40
+    span:
+    - body
+    - 8177
+    - 8254
+  label: 自汗屬氣虛虛濕熱陽虛
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d41
+    span:
+    - body
+    - 8254
+    - 8360
+  label: 盜汗血陰虛
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d42
+    span:
+    - body
+    - 8360
+    - 8415
+  label: 吃逆
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d43
+    span:
+    - body
+    - 8415
+    - 8456
+  label: 頭風有痰者多
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d44
+    span:
+    - body
+    - 8456
+    - 8593
+  label: 頭痛多主於痰
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d45
+    span:
+    - body
+    - 8593
+    - 8661
+  label: 頭眩
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d46
+    span:
+    - body
+    - 8661
+    - 8727
+  label: 眩運火動其痰
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d47
+    span:
+    - body
+    - 8727
+    - 8776
+  label: 眉稜痛
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er024_jc_001-d2d48
+    span:
+    - body
+    - 8776
+    - 8885
+  label: 耳聾
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3.h1s1
+    span:
+    - body
+    - 0
+    - 6103
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d2
+    span:
+    - body
+    - 2
+    - 665
+  label: 心痛即胃脘痛
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d3
+    span:
+    - body
+    - 665
+    - 825
+  label: 腰痛
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d4
+    span:
+    - body
+    - 825
+    - 937
+  label: 脅痛
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d5
+    span:
+    - body
+    - 937
+    - 1115
+  label: 腹痛
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d6
+    span:
+    - body
+    - 1115
+    - 1382
+  label: 痛風
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d7
+    span:
+    - body
+    - 1382
+    - 1455
+  label: 勞瘵其主在乎陰虛痰與血病
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d8
+    span:
+    - body
+    - 1455
+    - 1593
+  label: 咳血痰盛身熱多是血虛
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d9
+    span:
+    - body
+    - 1593
+    - 1756
+  label: 嘔血火載血上錯經妄行
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d10
+    span:
+    - body
+    - 1756
+    - 1783
+  label: 咯血
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d11
+    span:
+    - body
+    - 1783
+    - 1819
+  label: 衄血
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d12
+    span:
+    - body
+    - 1819
+    - 1847
+  label: 溺血
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d13
+    span:
+    - body
+    - 1847
+    - 2257
+  label: 下血
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d14
+    span:
+    - body
+    - 2257
+    - 2277
+  label: 腸風獨在胄與大腸出
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d15
+    span:
+    - body
+    - 2277
+    - 2384
+  label: 夢遺專主熱脫精
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d16
+    span:
+    - body
+    - 2384
+    - 2491
+  label: 精滑專主濕熱
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d17
+    span:
+    - body
+    - 2491
+    - 3009
+  label: 濁
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d18
+    span:
+    - body
+    - 3009
+    - 3096
+  label: 淋皆屬於痰熱
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d19
+    span:
+    - body
+    - 3096
+    - 3233
+  label: 小便不通
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d20
+    span:
+    - body
+    - 3233
+    - 3307
+  label: 關格
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d21
+    span:
+    - body
+    - 3307
+    - 3353
+  label: 小便不禁屬熱屬虛
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d22
+    span:
+    - body
+    - 3353
+    - 3443
+  label: 癇驚痰宜吐
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d23
+    span:
+    - body
+    - 3443
+    - 3490
+  label: 健忘
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d24
+    span:
+    - body
+    - 3490
+    - 3560
+  label: 怔忡大概屬血虛
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d25
+    span:
+    - body
+    - 3560
+    - 3570
+  label: 驚悸
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d26
+    span:
+    - body
+    - 3570
+    - 3597
+  label: 痓大率與癇病相似
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d27
+    span:
+    - body
+    - 3597
+    - 3717
+  label: 血塊一名積瘕
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d28
+    span:
+    - body
+    - 3717
+    - 3731
+  label: 吐蟲
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d29
+    span:
+    - body
+    - 3731
+    - 4091
+  label: 癥瘕
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d30
+    span:
+    - body
+    - 4091
+    - 4107
+  label: 茶癖
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d31
+    span:
+    - body
+    - 4107
+    - 4164
+  label: 癭氣
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d32
+    span:
+    - body
+    - 4164
+    - 4247
+  label: 疝
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d33
+    span:
+    - body
+    - 4247
+    - 4508
+  label: 㿗濕多疝氣灸大敦穴
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d34
+    span:
+    - body
+    - 4508
+    - 4826
+  label: 腳氣
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d35
+    span:
+    - body
+    - 4826
+    - 4984
+  label: 痿
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d36
+    span:
+    - body
+    - 4984
+    - 5108
+  label: 發熱陰虛難治
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d37
+    span:
+    - body
+    - 5108
+    - 5183
+  label: 陽虛惡寒
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d38
+    span:
+    - body
+    - 5183
+    - 5206
+  label: 手心熱
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d39
+    span:
+    - body
+    - 5206
+    - 5213
+  label: 手麻
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d40
+    span:
+    - body
+    - 5213
+    - 5245
+  label: 手木
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d41
+    span:
+    - body
+    - 5245
+    - 5281
+  label: 厥
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d42
+    span:
+    - body
+    - 5281
+    - 5295
+  label: 面寒面熱
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d43
+    span:
+    - body
+    - 5295
+    - 5347
+  label: 喉痹
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d44
+    span:
+    - body
+    - 5347
+    - 5403
+  label: 纏喉風
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d45
+    span:
+    - body
+    - 5403
+    - 5466
+  label: 咽喉生瘡並痛
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d46
+    span:
+    - body
+    - 5466
+    - 5528
+  label: 口瘡
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d47
+    span:
+    - body
+    - 5528
+    - 5578
+  label: 酒皶鼻血熱入肺
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d48
+    span:
+    - body
+    - 5578
+    - 5612
+  label: 肺癰
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d49
+    span:
+    - body
+    - 5612
+    - 5624
+  label: 肺痿
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d50
+    span:
+    - body
+    - 5624
+    - 5657
+  label: 天泡瘡
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d51
+    span:
+    - body
+    - 5657
+    - 5764
+  label: 漏瘡
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d52
+    span:
+    - body
+    - 5764
+    - 5825
+  label: 痔漏
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d53
+    span:
+    - body
+    - 5825
+    - 5851
+  label: 腸癰
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d54
+    span:
+    - body
+    - 5851
+    - 6064
+  label: 結核
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er024_jc_002-d3d55
+    span:
+    - body
+    - 6064
+    - 6103
+  label: 脫肛
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 8747
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4d2
+    span:
+    - body
+    - 2
+    - 2077
+  label: 婦人科
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d2d32
+    span:
+    - body
+    - 225
+    - 431
+  label: 血崩
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d2d33
+    span:
+    - body
+    - 431
+    - 799
+  label: 帶下赤白
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d2d34
+    span:
+    - body
+    - 799
+    - 866
+  label: 子嗣
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d2d35
+    span:
+    - body
+    - 866
+    - 990
+  label: 產前胎動
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d2d36
+    span:
+    - body
+    - 990
+    - 1247
+  label: 惡阻從痰治
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d2d37
+    span:
+    - body
+    - 1247
+    - 1469
+  label: 束胎
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d2d38
+    span:
+    - body
+    - 1469
+    - 1534
+  label: 安胎
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d2d39
+    span:
+    - body
+    - 1534
+    - 1557
+  label: 胎漏
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d2d40
+    span:
+    - body
+    - 1557
+    - 1591
+  label: 子腫濕多
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d2d41
+    span:
+    - body
+    - 1591
+    - 1658
+  label: 難產
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d2d42
+    span:
+    - body
+    - 1658
+    - 1822
+  label: 產後血暈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d2d43
+    span:
+    - body
+    - 1822
+    - 1846
+  label: 泄
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d2d44
+    span:
+    - body
+    - 1846
+    - 1903
+  label: 惡露不盡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d2d45
+    span:
+    - body
+    - 1903
+    - 1954
+  label: 中風
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d2d46
+    span:
+    - body
+    - 1954
+    - 2077
+  label: 發熱惡寒
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4d3
+    span:
+    - body
+    - 2077
+    - 8747
+  label: 小兒科
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d6
+    span:
+    - body
+    - 2117
+    - 2186
+  label: 吐瀉黃疸
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d7
+    span:
+    - body
+    - 2186
+    - 2473
+  label: 急慢驚風
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d8
+    span:
+    - body
+    - 2473
+    - 2555
+  label: 疳病
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d9
+    span:
+    - body
+    - 2555
+    - 2786
+  label: 痘瘡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d10
+    span:
+    - body
+    - 2786
+    - 2814
+  label: 腹脹
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d11
+    span:
+    - body
+    - 2814
+    - 2880
+  label: 夜啼
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d12
+    span:
+    - body
+    - 2880
+    - 2927
+  label: 脫囊腫大
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d13
+    span:
+    - body
+    - 2927
+    - 2961
+  label: 脫肛
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d14
+    span:
+    - body
+    - 2961
+    - 3003
+  label: 木舌
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d15
+    span:
+    - body
+    - 3003
+    - 3017
+  label: 癮疹
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d16
+    span:
+    - body
+    - 3017
+    - 3043
+  label: 咯紅
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d17
+    span:
+    - body
+    - 3043
+    - 3067
+  label: 吃泥胃熱故也
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d18
+    span:
+    - body
+    - 3067
+    - 3123
+  label: 痢疾食積
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d19
+    span:
+    - body
+    - 3123
+    - 3183
+  label: 解顱
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d20
+    span:
+    - body
+    - 3183
+    - 3197
+  label: 蛔蟲
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d21
+    span:
+    - body
+    - 3197
+    - 3209
+  label: 口噤
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d22
+    span:
+    - body
+    - 3209
+    - 3264
+  label: 風痰
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d23
+    span:
+    - body
+    - 3264
+    - 3376
+  label: 癩頭
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d24
+    span:
+    - body
+    - 3376
+    - 3398
+  label: 赤瘤
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d25
+    span:
+    - body
+    - 3398
+    - 3426
+  label: 鼻赤
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d26
+    span:
+    - body
+    - 3426
+    - 4357
+  label: 火豈君相五志俱有論
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d27
+    span:
+    - body
+    - 4357
+    - 5419
+  label: 氣屬陽動作火論
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d28
+    span:
+    - body
+    - 5419
+    - 6283
+  label: 血屬陰難成易虧論
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d29
+    span:
+    - body
+    - 6283
+    - 7088
+  label: 滯下辯論
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d30
+    span:
+    - body
+    - 7088
+    - 7964
+  label: 三焦之疾燥熱勝陰
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er024_jc_003-d4.d3d31
+    span:
+    - body
+    - 7964
+    - 8747
+  label: 泄瀉從濕治有多法
+  type: section
+  level: 3
+hash: sha256:0fe2ff78bccecb7d36500f9f2e209110ef3feef0cde1b5052f9247362dbec024
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
