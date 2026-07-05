@@ -210,7 +210,6 @@ markers:
   - {type: 'tls:seg-start', offset: 469, content: '', id: KR3er024_jc_002-d3.d2.p16s7, seg_type: comm, member_ids: [KR3er024_jc_002-d3.d2.p16s7]}
   - {type: 'tls:seg', offset: 469, content: '', id: KR3er024_jc_002-d3.d2.p16s7}
   - {type: punctuation, offset: 469, content: （, id: KR3er024_jc_002-bkkpn96}
-  - {type: substitution, offset: 475, original: 秤, replacement: 稱, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3901}}
   - {type: punctuation, offset: 476, content: ）, id: KR3er024_jc_002-bkkpn97}
   - {type: 'tls:seg-end', offset: 476, content: '', id: KR3er024_jc_002-d3.d2.p16s7_end, seg_type: comm}
   - {type: 'tls:seg', offset: 476, content: '', id: KR3er024_jc_002-d3.d2.p16s8}
@@ -2239,7 +2238,6 @@ markers:
   - {type: 'tls:seg', offset: 4133, content: '', id: KR3er024_jc_002-d3.d31.p2s6}
   - {type: punctuation, offset: 4137, content: ，, id: KR3er024_jc_002-bkkpn965}
   - {type: 'tls:seg', offset: 4137, content: '', id: KR3er024_jc_002-d3.d31.p2s7}
-  - {type: substitution, offset: 4138, original: 嚥, replacement: 咽, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0721}}
   - {type: punctuation, offset: 4140, content: 。, id: KR3er024_jc_002-bkkpn966}
   - {type: 'tls:seg', offset: 4140, content: '', id: KR3er024_jc_002-d3.d31.p2s8}
   - {type: punctuation, offset: 4146, content: ，, id: KR3er024_jc_002-bkkpn967}
@@ -2290,7 +2288,6 @@ markers:
   - {type: 'tls:seg', offset: 4235, content: '', id: KR3er024_jc_002-d3.d32.p8s1}
   - {type: punctuation, offset: 4239, content: ，, id: KR3er024_jc_002-bkkpn986}
   - {type: 'tls:seg', offset: 4239, content: '', id: KR3er024_jc_002-d3.d32.p8s2}
-  - {type: substitution, offset: 4241, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4557}}
   - {type: punctuation, offset: 4244, content: ，, id: KR3er024_jc_002-bkkpn987}
   - {type: 'tls:seg', offset: 4244, content: '', id: KR3er024_jc_002-d3.d32.p8s3}
   - {type: punctuation, offset: 4247, content: 。, id: KR3er024_jc_002-bkkpn988}
@@ -2434,7 +2431,6 @@ markers:
   - {type: 'tls:seg', offset: 4432, content: '', id: KR3er024_jc_002-d3.d33.p28s2}
   - {type: punctuation, offset: 4433, content: ，, id: KR3er024_jc_002-bkkpn1038}
   - {type: 'tls:seg', offset: 4433, content: '', id: KR3er024_jc_002-d3.d33.p28s3}
-  - {type: substitution, offset: 4433, original: 缽, replacement: 鉢, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1939}}
   - {type: punctuation, offset: 4439, content: ，, id: KR3er024_jc_002-bkkpn1039}
   - {type: 'tls:seg', offset: 4439, content: '', id: KR3er024_jc_002-d3.d33.p28s4}
   - {type: punctuation, offset: 4443, content: ，, id: KR3er024_jc_002-bkkpn1040}
@@ -3347,4 +3343,4 @@ markers:
   - {type: punctuation, offset: 6103, content: 。, id: KR3er024_jc_002-bkkpn1391}
   - {type: xml-element, offset: 6103, content: '', id: KR3er024_jc_002-d3.d55p6_end, name: p, role: close, attrs: {'xml:id': KR3er024_jc_002-d3.d55p6}}
   back: []
-hash: sha256:c73a24c01d0ccb93392e330a5fda0457124241277cd6982b079f66ba7d0e8d27
+hash: sha256:363b34080e94fd1dd4bc1286d82e6236a35ca318bd675c888d099e004ef6812d
