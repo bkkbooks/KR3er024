@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3er024/v1
 canonical_location: https://kanripo.org/bkk/KR3er024/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 平治會萃
   identifiers:
@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3er024_001.yaml, hash: 'sha256:6b09130b45b481552709dfe9985fc15af7e4fc5c3130c67f92ac33e4423c4927'}
-  - {seq: 2, filename: KR3er024_002.yaml, hash: 'sha256:65b2dff1d0e476cdf4b04ab3b9966a761005ce99608d2d72a1c8f95b761564cf'}
-  - {seq: 3, filename: KR3er024_003.yaml, hash: 'sha256:af026be3b8c902e36304ec6a45fe73658a90d9452189643afc32585c857ea98d'}
+  - {seq: 1, filename: KR3er024_001.yaml, hash: 'sha256:5bf66fc2a806d357414cc8987ac2bbe0a4d52cc4d2280fd9f38d961007ea5663'}
+  - {seq: 2, filename: KR3er024_002.yaml, hash: 'sha256:54db051799186ba000fdac7af7cb02c94433131682e0e892b2750949cc8ad5e7'}
+  - {seq: 3, filename: KR3er024_003.yaml, hash: 'sha256:bd25a90011f7041b8f63306a99b32139d17ec8d269b228ea98637c6f86fcf125'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3er024_001.markers.yaml, hash: 'sha256:ae9af72c82ec7127504f7fccfbec7a49a05d9c81cdef40762f4a982f698c1357'}
-  - {seq: 2, role: markers, filename: assets/KR3er024_002.markers.yaml, hash: 'sha256:363b34080e94fd1dd4bc1286d82e6236a35ca318bd675c888d099e004ef6812d'}
-  - {seq: 3, role: markers, filename: assets/KR3er024_003.markers.yaml, hash: 'sha256:5910d8257cd667f63ed685850d0a9dec062ea3916faa20f0a11a565981931ded'}
+  - {seq: 1, role: markers, filename: assets/KR3er024_001.markers.yaml, hash: 'sha256:70f8c2833c20d01514411ad64106263a0eb213c3be9bd5299c4c52b94a946d44'}
+  - {seq: 2, role: markers, filename: assets/KR3er024_002.markers.yaml, hash: 'sha256:bf0e3c59705bab4bc3c61d1f3084e59201d807d63784201aab1a946fad200ad3'}
+  - {seq: 3, role: markers, filename: assets/KR3er024_003.markers.yaml, hash: 'sha256:d093ad4380abc43ebc4d8a054e41c3b799511cec62848fe8e1f5a7a361120cc2'}
 table_of_contents:
 - ref:
     seq: 1
@@ -1495,4 +1495,7 @@ table_of_contents:
   label: 泄瀉從濕治有多法
   type: section
   level: 3
-hash: sha256:6b152904d0b8080183ab15a6c3fb519790fb894d306851b10b732a57472ea622
+hash: sha256:081054c4efaa82e748125d1ec6f54659bc4c093b4265f45a9cc932645a1ff16a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
