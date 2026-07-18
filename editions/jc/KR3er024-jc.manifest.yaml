@@ -21,9 +21,9 @@ assets:
   - {seq: 2, filename: KR3er024_002-jc.yaml, hash: 'sha256:65b2dff1d0e476cdf4b04ab3b9966a761005ce99608d2d72a1c8f95b761564cf'}
   - {seq: 3, filename: KR3er024_003-jc.yaml, hash: 'sha256:af026be3b8c902e36304ec6a45fe73658a90d9452189643afc32585c857ea98d'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3er024_001-jc.markers.yaml, hash: 'sha256:f91f8eaa6b8870c6cd592facbc8248ffe717269b08b576389672c99e97ad9f46'}
-  - {seq: 2, role: markers, filename: assets/KR3er024_002-jc.markers.yaml, hash: 'sha256:74d6efa51978eb50289c8cd9ba455b278f18cce8159049c4852feb0605cd8d4b'}
-  - {seq: 3, role: markers, filename: assets/KR3er024_003-jc.markers.yaml, hash: 'sha256:d052ca233b77a3b96b8a7d1fb4e7079f7fd8eac2138b00ea19cbaa221e6b2139'}
+  - {seq: 1, role: markers, filename: assets/KR3er024_001-jc.markers.yaml, hash: 'sha256:0b96f04c20db1927692504b903c53f5dc9711b886d52d5521a090648888ac18a'}
+  - {seq: 2, role: markers, filename: assets/KR3er024_002-jc.markers.yaml, hash: 'sha256:77df828127c0366963d6fb380a5c0b8cb4da8ea200541ddd142816590a2fd188'}
+  - {seq: 3, role: markers, filename: assets/KR3er024_003-jc.markers.yaml, hash: 'sha256:1c43e4b3da7aa0861b82cc1cd9f86dcb9d63221474a50ba17f1b80d764532628'}
 table_of_contents:
 - ref:
     seq: 1
@@ -1495,4 +1495,4 @@ table_of_contents:
   label: 泄瀉從濕治有多法
   type: section
   level: 3
-hash: sha256:76a92b1b63451c3e04d0cbbd698adf6aefb8cf896141369e90d08c9d9285ca65
+hash: sha256:d769631b02517a4e7e3f4388d209e4b02001c83b98329f74d9bb83117db54d57
